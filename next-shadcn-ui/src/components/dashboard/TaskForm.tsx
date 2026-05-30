@@ -168,7 +168,7 @@ export function TaskForm({
                 <Select
                   value={form.projectId}
                   onValueChange={(value) =>
-                    setForm({ ...form, projectId: value })
+                    setForm({ ...form, projectId: value as string })
                   }
                 >
                   <SelectTrigger className="w-full">
@@ -189,7 +189,9 @@ export function TaskForm({
                 </Label>
                 <Select
                   value={form.userId}
-                  onValueChange={(value) => setForm({ ...form, userId: value })}
+                  onValueChange={(value) =>
+                    setForm({ ...form, userId: value as string })
+                  }
                 >
                   <SelectTrigger className="w-full">
                     <SelectValue placeholder="Selecciona miembro" />
@@ -210,7 +212,9 @@ export function TaskForm({
                 <Label>Estado</Label>
                 <Select
                   value={form.status}
-                  onValueChange={(value) => setForm({ ...form, status: value })}
+                  onValueChange={(value) =>
+                    setForm({ ...form, status: value as string })
+                  }
                 >
                   <SelectTrigger className="w-full">
                     <SelectValue placeholder="Selecciona estado" />
@@ -231,7 +235,7 @@ export function TaskForm({
                 <Select
                   value={form.priority}
                   onValueChange={(value) =>
-                    setForm({ ...form, priority: value })
+                    setForm({ ...form, priority: value as string })
                   }
                 >
                   <SelectTrigger className="w-full">

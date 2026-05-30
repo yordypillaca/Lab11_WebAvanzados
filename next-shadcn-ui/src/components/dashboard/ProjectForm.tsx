@@ -196,7 +196,9 @@ export function ProjectForm({
                 </Label>
                 <Select
                   value={form.category}
-                  onValueChange={(value) => setForm({ ...form, category: value })}
+                  onValueChange={(value) =>
+                    setForm({ ...form, category: value as string })
+                  }
                 >
                   <SelectTrigger className="w-full">
                     <SelectValue placeholder="Selecciona categoría" />
@@ -217,7 +219,9 @@ export function ProjectForm({
                 </Label>
                 <Select
                   value={form.priority}
-                  onValueChange={(value) => setForm({ ...form, priority: value })}
+                  onValueChange={(value) =>
+                    setForm({ ...form, priority: value as string })
+                  }
                 >
                   <SelectTrigger className="w-full">
                     <SelectValue placeholder="Selecciona prioridad" />
@@ -238,7 +242,9 @@ export function ProjectForm({
                 <Label>Estado</Label>
                 <Select
                   value={form.status}
-                  onValueChange={(value) => setForm({ ...form, status: value })}
+                  onValueChange={(value) =>
+                    setForm({ ...form, status: value as string })
+                  }
                 >
                   <SelectTrigger className="w-full">
                     <SelectValue placeholder="Selecciona estado" />

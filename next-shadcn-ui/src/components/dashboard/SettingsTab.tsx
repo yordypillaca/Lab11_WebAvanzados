@@ -80,7 +80,7 @@ export function SettingsTab() {
               <Label>Idioma</Label>
               <Select
                 value={form.language}
-                onValueChange={(v) => set("language", v)}
+                onValueChange={(v) => set("language", v as string)}
               >
                 <SelectTrigger className="w-full">
                   <SelectValue />
@@ -99,7 +99,7 @@ export function SettingsTab() {
               <Label>Zona horaria</Label>
               <Select
                 value={form.timezone}
-                onValueChange={(v) => set("timezone", v)}
+                onValueChange={(v) => set("timezone", v as string)}
               >
                 <SelectTrigger className="w-full">
                   <SelectValue />

@@ -189,7 +189,9 @@ export function MemberForm({
                 </Label>
                 <Select
                   value={form.role}
-                  onValueChange={(value) => setForm({ ...form, role: value })}
+                  onValueChange={(value) =>
+                    setForm({ ...form, role: value as string })
+                  }
                 >
                   <SelectTrigger className="w-full">
                     <SelectValue placeholder="Selecciona rol" />
@@ -243,7 +245,7 @@ export function MemberForm({
               <Select
                 value={form.projectId}
                 onValueChange={(value) =>
-                  setForm({ ...form, projectId: value })
+                  setForm({ ...form, projectId: value as string })
                 }
               >
                 <SelectTrigger className="w-full">
